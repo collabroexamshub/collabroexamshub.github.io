@@ -1,0 +1,7 @@
+# robots.txt for CollabroExams
+# Allow all search engines to crawl the site
+User-agent: *
+Disallow:
+
+# Reference to your sitemap
+Sitemap: https://collabro.ca/sitemap-index.xml
